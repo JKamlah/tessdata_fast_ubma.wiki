@@ -1,10 +1,10 @@
-Apostrophe '
-Diacritic over e è,é
+Apostrophe '  
+Diacritic over e è,é  
 
-GT -> OCR
-L -> l
-k -> t
-R -> N
-N -> R
-ſ -> f
-f -> ſ
+GT -> OCR 
+L -> l  
+k -> t  
+R -> N  
+N -> R  
+ſ -> f  
+f -> ſ  
