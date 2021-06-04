@@ -1,7 +1,7 @@
 Apostrophe '  
 Diacritic over e è,é  
 
-GT -> OCR 
+GT -> OCR   
 L -> l  
 k -> t  
 R -> N  
